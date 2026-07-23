@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modified Affine Cipher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Modified Affine Cipher</h1>
+
+    <div class="keys-grid">
+        <div class="input-group">
+            <label for="keyA">A (Multiplier)</label>
+            <input type="number" id="keyA" value="7">
+            <span id="keyAError" class="error">Key A must be coprime to 95!</span>
+        </div>
+        <div class="input-group">
+            <label for="keyB">B (Additive Shift)</label>
+            <input type="number" id="keyB" value="12">
+        </div>
+    </div>
+
+    <div class="input-group">
+        <label for="inputText">Input Plaintext or Ciphertext</label>
+        <textarea id="inputText" placeholder="Type your text here..."></textarea>
+    </div>
+
+    <div class="button-group">
+        <button class="btn-encrypt" onclick="processText(true)">Encrypt</button>
+        <button class="btn-decrypt" onclick="processText(false)">Decrypt</button>
+    </div>
+
+    <div class="input-group">
+        <label for="outputText">Output</label>
+        <textarea id="outputText" readonly></textarea>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
